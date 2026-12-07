@@ -1,0 +1,20 @@
+{
+  "name": "kiss_icp",
+  "package": "kiss-icp",
+  "version": "1.0.0",
+  "title": "مكتبة kiss_icp — مكتبة kiss_icp للغة APL للغة APL",
+  "description": "مكتبة kiss_icp للغة APL. كلمات عربية للغة APL تلف حزمة kiss_icp.",
+  "entry": "kiss_icp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "kiss-icp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "kiss_icp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-kiss_icp"
+}
